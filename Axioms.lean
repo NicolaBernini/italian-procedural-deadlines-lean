@@ -1,0 +1,6 @@
+import Deadline
+
+#print axioms ItalianProceduralDeadlines.firstEligible_iff
+#print axioms ItalianProceduralDeadlines.adjust_ok_iff
+#print axioms ItalianProceduralDeadlines.unconfirmed_refuses
+#print axioms ItalianProceduralDeadlines.exhausted_iff

@@ -1,0 +1,9 @@
+name = "italian-procedural-deadlines"
+version = "0.1.0"
+defaultTargets = ["Deadline", "DeadlineTests"]
+
+[[lean_lib]]
+name = "Deadline"
+
+[[lean_lib]]
+name = "DeadlineTests"
